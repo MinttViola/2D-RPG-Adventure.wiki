@@ -1,1 +1,1 @@
-В классе main создается JFrame, GamePanel, задается настройка окна. 
+В классе main создается JFrame, [GamePanel](https://github.com/MinttViola/2D-RPG-Adventure/wiki/GamePanel), задается настройка окна. 
